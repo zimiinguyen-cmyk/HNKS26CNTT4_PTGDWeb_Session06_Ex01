@@ -1,0 +1,14 @@
+/* Bài N3: viết các quy tắc ở đây (xem đề). */
+h1, h2 {
+    color: #1b4f72;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.schedule > li {
+    color:#1b4f72;
+    font-weight: 700;
+}
+.schedule > li > ul > li {
+    color: #3d3d3d;
+    font-weight: 400;
+}
